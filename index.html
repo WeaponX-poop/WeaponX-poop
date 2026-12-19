@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rongtao Tong | Mathematics &amp; Statistics</title>
+  <meta name="description" content="Rongtao Tong’s portfolio of projects in number theory, harmonic analysis and statistical computing.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <!-- The browser reads the styles here, then runs the scripts after the HTML is ready. -->
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <script src="knot.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#work">Skip to selected work</a>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="#top" aria-label="Rongtao Tong, home">RT<span>.</span></a>
+      <nav aria-label="Main">
+        <a href="#top" aria-current="location">Overview</a>
+        <a href="#work">Work</a>
+        <a href="#background">Background</a>
+      </nav>
+      <div class="mode">
+        <button id="theme" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 14.1A9.2 9.2 0 0 1 9.9 3.1a9.2 9.2 0 1 0 11 11Z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.3"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="name">
+      <!-- START HERE. Change the text between the tags and save with Ctrl+S. -->
+      <div class="intro">
+        <p class="eyebrow">Mathematics &amp; Statistics</p>
+        <h1 id="name">Rongtao Tong<span>.</span></h1>
+        <p class="bio">I’m a master’s student in mathematics at the <a href="#background">University of Padua</a>. My interests include number theory, harmonic analysis, and statistical computing.</p>
+        <div class="actions">
+          <button class="primary" type="button" id="resume">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2.5H6A1.5 1.5 0 0 0 4.5 4v16A1.5 1.5 0 0 0 6 21.5h12a1.5 1.5 0 0 0 1.5-1.5V8.5zM13.5 2.5v6h6M8.5 12.5h7m-7 4h7"/></svg>
+            View résumé
+          </button>
+          <span class="place">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>
+            Padua, Italy
+          </span>
+        </div>
+      </div>
+      <!-- The drawing is built from a mathematical formula in knot.js. -->
+      <figure class="model">
+        <canvas id="knot" width="1000" height="700" tabindex="0" role="img"
+          aria-label="A three-dimensional trefoil knot. Drag or use the arrow keys to rotate. Press Home to reset.">
+          A trefoil knot drawn as a wire mesh.
+        </canvas>
+        <figcaption>
+          <button id="spin" type="button" aria-label="Start rotation" title="Start rotation">
+            <svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5Z"/></svg>
+            <svg class="pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>
+          </button>
+          <span class="model-label">Trefoil knot</span>
+          <span class="hint">Drag to rotate</span>
+          <button id="reset" type="button" aria-label="Reset rotation" title="Reset rotation">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.3 10a8.8 8.8 0 1 1 1.9 8.1M3 4v6h6"/></svg>
+          </button>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="work" aria-labelledby="selected">
+      <div class="heading">
+        <h2 id="selected">Selected work</h2>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="math" aria-pressed="false">Mathematics</button>
+          <button type="button" data-filter="stats" aria-pressed="false">Statistics</button>
+        </div>
+      </div>
+      <p class="sr-only" aria-live="polite" id="results"></p>
+      <!-- To add your own project, copy one complete details block. Give it a unique id. -->
+
+      <!-- PROJECT · Harmonic analysis -->
+      <details class="project" id="fourier" data-subject="math">
+        <summary>
+          <img src="fourier.svg" alt="" width="184" height="112">
+          <span class="entry">
+            <span class="meta">MAT436 <span>·</span> <time datetime="2025-12">Dec 2025</time></span>
+            <span class="title">Fourier series on compact abelian groups</span>
+            <span class="abstract">See how partial Fourier sums approximate a square wave, one harmonic at a time.</span>
+          </span>
+          <span class="plus" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>Choosing the best finite approximation</h3>
+          <p>On the circle, a Fourier series uses functions of the form <span class="math">e<sup>int</sup></span>. On a compact abelian group, continuous homomorphisms into the unit circle play the same role. These functions are called characters.</p>
+          <p>With normalized Haar measure, distinct characters are orthogonal. If I keep a finite set of characters and form the corresponding partial Fourier sum, the residual is orthogonal to every character I kept. For a square-integrable function this gives the smallest possible squared error within their span.</p>
+          <h3>A square wave on the circle</h3>
+          <p>The square wave below alternates between −1 and 1. Move the slider to add odd harmonics to the approximation.</p>
+          <figure class="wave">
+            <svg id="plot" role="img" aria-label="A square wave and its partial Fourier sum" viewBox="0 0 640 215">
+              <path d="M10 107.5H630M320 10V205" fill="none" class="axis"/>
+              <path d="M10 173H320V42H630" class="target" stroke-dasharray="6 5" stroke-width="1.6" fill="none"/>
+              <path id="approx" stroke="currentColor" stroke-width="2.7" fill="none"/>
+            </svg>
+            <div class="controls">
+              <label for="terms">Odd harmonics <output id="count" for="terms">5</output></label>
+              <input id="terms" type="range" min="1" max="40" value="5">
+            </div>
+            <figcaption>The dashed line is the target. The solid curve is the partial sum over one period, from −π to π.</figcaption>
+          </figure>
+          <p>As the number of terms grows, the ripples near each jump occupy a narrower interval. The overshoot persists. This is the Gibbs phenomenon, and it illustrates why a good fit in mean square can still have conspicuous local errors.</p>
+          <button type="button" class="collapse">Close project</button>
+        </div>
+      </details>
+
+      <!-- PROJECT · Multivariate statistics -->
+      <details class="project" id="fmri" data-subject="stats">
+        <summary>
+          <img src="fmri.svg" alt="" width="184" height="112">
+          <span class="entry">
+            <span class="meta">STA437 <span>·</span> <time datetime="2025-04">Apr 2025</time></span>
+            <span class="title">Patterns in resting-state fMRI data</span>
+            <span class="abstract">What can four principal components tell us about signals from 110 brain regions?</span>
+          </span>
+          <span class="plus" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>From 110 signals to four components</h3>
+          <p>For my multivariate statistics project, I used resting-state scans from 47 participants at the Yale site of the Autism Brain Imaging Data Exchange (ABIDE). Each scan contained 196 measurements for each of 110 brain regions.</p>
+          <p>I standardized each region’s signal within each participant and stacked the scans into a matrix with 9,212 rows. These rows represent time points from 47 people, so treating them as 9,212 independent participants would overstate the evidence.</p>
+          <h3>What the projection showed</h3>
+          <p>I compared successive eigenvalues of the covariance matrix to choose four principal components. The first and fourth components accounted for 12.3% and 5.8% of the variance, respectively. When I plotted those two scores, the autism and control groups overlapped substantially.</p>
+          <p>Principal component analysis finds directions of large variation. A direction that explains a lot of variation can still tell us very little about group membership. The plot alone cannot establish predictive accuracy.</p>
+          <button type="button" class="collapse">Close project</button>
+        </div>
+      </details>
+
+      <!-- PROJECT · Number theory -->
+      <details class="project" id="eta" data-subject="math">
+        <summary>
+          <img src="eta.svg" alt="" width="184" height="112">
+          <span class="entry">
+            <span class="meta">MAT495 <span>·</span> <time datetime="2024-04">Apr 2024</time></span>
+            <span class="title">Modular forms and Dedekind eta functions</span>
+            <span class="abstract">How matching just two coefficients reveals an identity for an Eisenstein series.</span>
+          </span>
+          <span class="plus" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>Where does the coefficient 256 come from?</h3>
+          <p>My independent reading project studied how to express Eisenstein series using quotients of Dedekind eta functions. For the weight-four series, the two candidate functions are</p>
+          <p class="equation"><i>A</i> = η(<i>z</i>)<sup>16</sup> / η(2<i>z</i>)<sup>8</sup> &nbsp; &nbsp; <i>B</i> = η(2<i>z</i>)<sup>16</sup> / η(<i>z</i>)<sup>8</sup>.</p>
+          <p>Both belong to the same two-dimensional space of weight-four modular forms on Γ₀(2). Their leading terms differ, so they form a basis. Once that is established, two coefficients are enough to identify a form in this space.</p>
+          <p>With <span class="math">q = e<sup>2πiz</sup></span>, the expansions begin with <span class="math">A = 1 − 16q + …</span> and <span class="math">B = q + …</span>. The Eisenstein series begins with <span class="math">E₄ = 1 + 240q + …</span>. Matching constant terms fixes the coefficient of <i>A</i> at 1. Matching the coefficient of <i>q</i> then gives 240 + 16 = 256.</p>
+          <p class="equation"><i>E</i>₄ = <i>A</i> + 256<i>B</i></p>
+          <button type="button" class="collapse">Close project</button>
+        </div>
+      </details>
+    </section>
+
+    <section id="background" aria-labelledby="education">
+      <div class="heading"><h2 id="education">Background</h2></div>
+      <div class="education">
+        <div><h3>University of Padua</h3><p>MSc in Mathematics, in progress</p></div>
+        <time datetime="2026">2026–present</time>
+      </div>
+      <div class="education">
+        <div><h3>University of Toronto</h3><p>Honours BSc, double major in Mathematics and Statistics</p></div>
+        <time datetime="2025-06">June 2025</time>
+      </div>
+      <div class="education">
+        <div><h3>Technical skills</h3><p>Python (NumPy, SciPy), R (ggplot2), SageMath, Git and LaTeX</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap"><span>© Rongtao Tong</span><a href="#top">Back to top</a></footer>
+
+  <!-- RÉSUMÉ. This is a short public version. The print button also lets you save a PDF. -->
+  <dialog id="cv" aria-labelledby="cv-title">
+    <form method="dialog" class="dialog-actions">
+      <button type="button" id="print">Print or save PDF</button>
+      <button aria-label="Close résumé" autofocus>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </form>
+    <h2 id="cv-title">Rongtao Tong</h2>
+    <p>Mathematics &amp; Statistics · Padua, Italy</p>
+    <h3>Education</h3>
+    <p><strong>University of Padua</strong> · 2026–present<br>MSc in Mathematics, in progress</p>
+    <p><strong>University of Toronto</strong> · June 2025<br>Honours BSc, double major in Mathematics and Statistics</p>
+    <h3>Selected projects at the University of Toronto</h3>
+    <p><strong>Fourier analysis · MAT436</strong><br>Proved the convolution theorem and showed that partial Fourier sums are orthogonal projections on compact abelian groups.</p>
+    <p><strong>Multivariate statistics · STA437</strong><br>Standardized 110 regional signals across 47 participants. Projected the data onto four principal components in R and visualized group overlap with ggplot2.</p>
+    <p><strong>Modular forms · MAT495</strong><br>Computed power series in SageMath and solved linear systems to express Eisenstein series as linear combinations of Dedekind eta quotients.</p>
+    <h3>Tools</h3>
+    <p>Python (NumPy, SciPy), R (ggplot2), SageMath, Git and LaTeX</p>
+  </dialog>
+</body>
+</html>
