@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A trefoil knot in three dimensions — Rongtao Tong</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="knot.js" defer></script>
+</head>
+<body>
+  <main>
+    <article>
+      <nav><a href="index.html">Rongtao Tong</a></nav>
+      <h1>A trefoil knot in three dimensions</h1>
+      <p>Drag the knot or use the arrow keys to rotate it. Press Home to reset the view.</p>
+      <hr>
+      <figure>
+        <canvas id="knot" width="540" height="375" tabindex="0" role="img"
+          aria-label="Trefoil knot. Use the arrow keys to rotate and Home to reset."></canvas>
+        <button id="spin" type="button">Start rotation</button>
+        <button id="reset" type="button">Reset view</button>
+      </figure>
+      <h2>Parametrization</h2>
+      <p>The centre of the tube follows the curve</p>
+      <p class="equation">
+        <i>x</i>(<i>t</i>) = sin <i>t</i> + 2 sin(2<i>t</i>),<br>
+        <i>y</i>(<i>t</i>) = cos <i>t</i> − 2 cos(2<i>t</i>),<br>
+        <i>z</i>(<i>t</i>) = −1.08 sin(3<i>t</i>),
+      </p>
+      <p>where 0 ≤ <i>t</i> ≤ 2π. At each crossing in the projection onto the <i>xy</i>-plane, the <i>z</i>-coordinate determines which strand passes above the other.</p>
+    </article>
+  </main>
+</body>
+</html>

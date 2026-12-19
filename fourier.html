@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fourier series on compact abelian groups — Rongtao Tong</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <article>
+      <nav><a href="index.html">Rongtao Tong</a></nav>
+      <h1>Fourier series on compact abelian groups</h1>
+      <p><i>MAT436, University of Toronto, December 2025</i></p>
+      <hr>
+      <h2>Choosing the best finite approximation</h2>
+      <p>On the circle, a Fourier series uses functions of the form <span class="math">e<sup>int</sup></span>. On a compact abelian group, continuous homomorphisms into the unit circle play the same role. These functions are called characters.</p>
+      <p>With normalized Haar measure, distinct characters are orthogonal. If I keep a finite set of characters and form the corresponding partial Fourier sum, the residual is orthogonal to every character I kept. For a square-integrable function this gives the smallest possible squared error within their span.</p>
+      <h2 id="square-wave">A square wave on the circle</h2>
+      <p>For a square wave of period 2π with values −1 and 1, the first <i>n</i> odd harmonics give the partial sum</p>
+      <p class="equation"><i>S</i><sub>n</sub>(<i>x</i>) = (4/π) ∑<sub><i>j</i>=0</sub><sup><i>n</i>−1</sup> sin((2<i>j</i>+1)<i>x</i>)/(2<i>j</i>+1).</p>
+      <p>Move the slider to change the number of terms in the sum.</p>
+      <figure class="wave">
+        <svg id="plot" role="img" aria-label="A square wave and its partial Fourier sum" viewBox="0 0 640 215">
+          <path d="M10 107.5H630M320 10V205" fill="none" class="axis"/>
+          <path d="M10 173H320V42H630" class="target" stroke-dasharray="6 5" stroke-width="1.6" fill="none"/>
+          <path id="approx" stroke="currentColor" stroke-width="2.7" fill="none"/>
+        </svg>
+        <div class="controls">
+          <label for="terms">Odd harmonics <output id="count" for="terms">5</output></label>
+          <input id="terms" type="range" min="1" max="40" value="5">
+        </div>
+        <figcaption>The dashed line is the target. The solid curve is the partial sum over one period, from −π to π.</figcaption>
+      </figure>
+      <p>As the number of terms grows, the ripples near each jump occupy a narrower interval. The overshoot persists. This is the Gibbs phenomenon, and it illustrates why a good fit in mean square can still have conspicuous local errors.</p>
+    </article>
+  </main>
+</body>
+</html>

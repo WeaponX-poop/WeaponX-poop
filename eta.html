@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modular forms and Dedekind eta quotients — Rongtao Tong</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <article>
+      <nav><a href="index.html">Rongtao Tong</a></nav>
+      <h1>Modular forms and Dedekind eta quotients</h1>
+      <p><i>MAT495, University of Toronto, April 2024</i></p>
+      <hr>
+      <h2>Where does the coefficient 256 come from?</h2>
+      <p>My independent reading project studied how to express Eisenstein series using quotients of Dedekind eta functions. For the weight-four series, the two candidate functions are</p>
+      <p class="equation"><i>A</i> = η(<i>z</i>)<sup>16</sup> / η(2<i>z</i>)<sup>8</sup>, &nbsp; <i>B</i> = η(2<i>z</i>)<sup>16</sup> / η(<i>z</i>)<sup>8</sup>.</p>
+      <p>Both belong to the same two-dimensional space of weight-four modular forms on Γ₀(2). Their leading terms differ, so they form a basis. Once that is established, two coefficients are enough to identify a form in this space.</p>
+      <p>With <span class="math">q = e<sup>2πiz</sup></span>, the expansions begin with <span class="math">A = 1 − 16q + …</span> and <span class="math">B = q + …</span>. The Eisenstein series begins with <span class="math">E₄ = 1 + 240q + …</span>. Matching constant terms fixes the coefficient of <i>A</i> at 1. Matching the coefficient of <i>q</i> then gives 240 + 16 = 256.</p>
+      <p class="equation"><i>E</i>₄ = <i>A</i> + 256<i>B</i></p>
+    </article>
+  </main>
+</body>
+</html>

@@ -63,7 +63,6 @@
   }
 
   function draw() {
-    const dark = document.documentElement.classList.contains("dark");
     const mesh = getComputedStyle(document.documentElement).getPropertyValue("--accent").trim();
     const view = points.map(([x, y, z, nx, ny, nz]) => [...project(x,y,z), ...project(nx,ny,nz)]);
     const xs = view.map(p => p[0]), ys = view.map(p => p[1]);
@@ -89,8 +88,7 @@
     visible.sort((p,q) => p.depth - q.depth);
     for (const {a,b,c,d} of visible) {
       const light = Math.max(0, -0.3*a[3] - 0.55*a[4] + 0.77*a[5]);
-      ctx.fillStyle = dark ? "hsl(225 45% " + (14+light*18) + "%)" :
-                             "hsl(224 96% " + (81+light*18.8) + "%)";
+      ctx.fillStyle = "hsl(224 96% " + (81+light*18.8) + "%)";
       ctx.beginPath();
       ctx.moveTo(a[0], a[1]);
       ctx.lineTo(b[0], b[1]);
@@ -116,7 +114,7 @@
   function setRunning(value) {
     cancelAnimationFrame(frame);
     running = value;
-    spin.classList.toggle("running", value);
+    spin.textContent = value ? "Pause rotation" : "Start rotation";
     spin.title = value ? "Pause rotation" : "Start rotation";
     spin.setAttribute("aria-label", spin.title);
     if (value && inView) frame = requestAnimationFrame(tick);

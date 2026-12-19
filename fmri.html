@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Principal component analysis of resting-state fMRI data — Rongtao Tong</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <article>
+      <nav><a href="index.html">Rongtao Tong</a></nav>
+      <h1>Principal component analysis of resting-state fMRI data</h1>
+      <p><i>STA437, University of Toronto, April 2025</i></p>
+      <hr>
+      <h2>From 110 signals to four components</h2>
+      <p>For my multivariate statistics project, I used resting-state scans from 47 participants at the Yale site of the Autism Brain Imaging Data Exchange (ABIDE). Each scan contained 196 measurements for each of 110 brain regions.</p>
+      <p>I standardized each region’s signal within each participant and stacked the scans into a matrix with 9,212 rows. These rows represent time points from 47 people, so treating them as 9,212 independent participants would overstate the evidence.</p>
+      <h2>What the projection showed</h2>
+      <p>I compared successive eigenvalues of the covariance matrix to choose four principal components. The first and fourth components accounted for 12.3% and 5.8% of the variance, respectively. When I plotted those two scores, the autism and control groups overlapped substantially.</p>
+      <p>Principal component analysis finds directions of large variation. A direction that explains a lot of variation can still tell us very little about group membership. The plot alone cannot establish predictive accuracy.</p>
+    </article>
+  </main>
+</body>
+</html>
